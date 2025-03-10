@@ -1,1 +1,1 @@
-https://github.com/ojsef39/nix-base/wiki/
+https://github.com/ojsef39/nix-base/wiki/FAQ
