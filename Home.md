@@ -1,1 +1,1 @@
-Welcome to the nix-personal wiki!
+https://github.com/ojsef39/nix-base/wiki/
